@@ -28,7 +28,7 @@ const toyMessages = [
         '「NARUTO」',
         '「Attack on Titan」',
         'There are so many manga series here',
-        'There is a dialy.',
+        'There is a diary.',
     ];
 
 /* function */
@@ -40,7 +40,7 @@ function addCount() {
 function showLaptopStory() {
     const messages = [
         '....stop on this screen？I have to send it quickly. will he forgive me for sending his present late...',
-        'Okay.. Tracking id is 「LP106017038JP」. '
+        'Okay.. Tracking ID is 「LP106017038JP」. '
     ];
 
     let index = 0;
