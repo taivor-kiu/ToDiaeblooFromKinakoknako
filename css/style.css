@@ -1,0 +1,266 @@
+html{
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+body{
+    width:100%;
+    height:100%;
+    margin:0;
+    padding:0;
+
+    background-color:black;
+    /*overflow:hidden;*/
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+.fullscreen{
+    display:block;
+
+    position:relative;
+
+    /*width:min(100vw, calc(100vh * 3 / 4));*/
+    width:100%;
+    height:66vh;
+    aspect-ratio:3 / 4;
+/*
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100vw;
+    height:66vh;
+*/
+    object-fit:contain;
+
+    background-color:rgba(0,0,0,0.8);
+
+    z-index:9999;
+}
+
+.gameContainer{
+    /*display: none;*/
+    position:relative;
+
+    /*width:min(100vw, calc(100vh * 3 / 4));*/
+    height:66vh;
+    aspect-ratio:3 / 4;
+
+    /*background-image:url(../images/room.jpeg);*/
+    background-size:100% 100%;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.topContainer{
+    /*display: none;*/
+    position:relative;
+
+    /*width:min(100vw, calc(100vh * 3 / 4));*/
+    height:66vh;
+    aspect-ratio:3 / 4;
+
+    background-image:url(../images/room.jpeg);
+    background-size:100% 100%;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.doorContainer{
+    /*display: none;*/
+    position:relative;
+
+    /*width:min(100vw, calc(100vh * 3 / 4));*/
+    height:66vh;
+    aspect-ratio:3 / 4;
+
+    background-image:url(../images/door.jpeg);
+    background-size:100% 100%;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+.successContainer{
+    /*display: none;*/
+    position:relative;
+
+    /*width:min(100vw, calc(100vh * 3 / 4));*/
+    height:66vh;
+    aspect-ratio:3 / 4;
+
+    background-image:url(../images/letter.jpeg);
+    background-size:100% 100%;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.list{
+    display:flex;
+    flex-direction: column;
+}
+
+.hidebtn{
+    position: absolute;
+/* 後で有効に*/
+    background: transparent;
+    border: none;
+    color: transparent;
+}
+/*
+.top{
+    height:60%;
+}*/
+.bottom{
+    width:min(100vw, calc(100vh * 3 / 4));
+    padding-left: 16px;
+    /*height:33vh;*/
+    /*background-color: rgba(0, 0, 0, 0.5);*/
+    background-color: rgb(232, 232, 232);
+}
+
+/*各ボタン*/
+
+#dialy{
+    width:15%;
+    height:20%;
+    left: 8%;
+    top: 53%;
+}
+
+#sanchan{
+    width:20%;
+    height:8%;
+    left: 43%;
+    top: 25%;
+}
+
+#box{
+    width:12%;
+    height:7%;
+    left: 24%;
+    top: 39%;
+}
+
+#laptop{
+    width:18%;
+    height:13%;
+    left: 41%;
+    top: 38%;
+}
+
+#card{
+    width:7%;
+    height:5%;
+    left: 31%;
+    top: 47%;
+}
+
+#record{
+    width:15%;
+    height:8%;
+    left: 20%;
+    top: 81%;
+}
+
+#door{
+    width:25%;
+    height:40%;
+    left: 75%;
+    top: 30%;
+}
+
+#yes{
+    height: 55px;
+    font-size: 40px;
+}
+
+#no{
+    height: 55px;
+    font-size: 40px;
+}
+
+#text {
+  white-space: pre-wrap;
+    gap: 10%;
+    width:90%;
+    /*width: min(90vw, 360px);*/
+    min-height: 80px;
+    font-size: 40px;
+    line-height: 1.6;
+}
+
+/*img {
+    max-width: 80vw;
+    height: auto;
+    
+}*/
+#display{
+    position: absolute;
+    font-size: 60px;
+    top: 9%;
+    left: 39%;
+    
+}
+
+#dialyimg{
+    display: none;
+}
+
+#recordimg{
+    display: none;
+}
+
+#laptopimg{
+    display: none;
+}
+
+#cardimg{
+    display: none;
+}
+
+#keyboard{
+    position:absolute;
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:8px;
+    width:43%;
+    top: 25%;
+    left: 29%;
+}
+
+#keyboard button{
+    height: 55px;
+    font-size: 50px;
+}
+
+#clear{
+  position:absolute;
+    width:15%;
+    top: 70%;
+    left: 29%;
+    height: 55px;
+    font-size: 50px;
+}
+
+#enter{
+  position:absolute;
+    width:15%;
+    top: 70%;
+    left: 45%;
+    height: 55px;
+    font-size: 50px;
+}
+
+#reset{
+   position: center;
+   height: 55px;
+   font-size: 40px;
+}
+
+#start{
+   position: center;
+   height: 55px;
+   font-size: 40px;
+}
